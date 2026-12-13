@@ -10,7 +10,7 @@ services:
     name: seam-gateway
     runtime: image
     image:
-      url: ghcr.io/312-dev/seam-server@sha256:c49b8e1cb2aaf8115484d858866933611613c8aa8859125dfd2dbbd454d3ffdf
+      url: ghcr.io/312-dev/seam-server@sha256:3d6660db1bd941f9e9f54fca36ebe933adda0bd560b48d546ea340523df976ac
     plan: starter
     region: oregon
     healthCheckPath: /health
